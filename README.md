@@ -6,6 +6,8 @@ The solution enables Farmers to access useful infornation using simple mobile ph
 
 ## Architecture
 
+![Project Architecture](./screenshorts/azure.drawio.png)
+
 ## Files
 
 - `app.py` — HTTP routes: `/api/ussd`
