@@ -20,16 +20,19 @@ The solution enables Farmers to access useful infornation using simple mobile ph
 
 ### Create Azure Resource Group
 
-![image alt](./screenshorts/Azure-resource-group.png)
+![USSD/SMS GATEWAY RESOURCE GROUP](./screenshorts/Azure-resource-group.png)
 
 ### Create SQL database an SQL server inside the Resource Group
 
+![SQL DB CONFIGURATION](<img src="./screenshorts/sql-database.png" alt="SQL DB CONFIGURATION" style="width:60%; height:auto;">)
+
 ### Create Azure App Service and select a pricing plan
+
+![ ](<img src="./screenshorts/app-service.png" alt="Azure App Service" style="width:60%; height:auto;">)
 
 ### Deploy project to Azure App Service using vscode extension
 
 ### Create a ussd channel and link the callback url to Azure App service url
-
 
 ## Testing Project on Africa's Talking Simulator Sandbox
 
