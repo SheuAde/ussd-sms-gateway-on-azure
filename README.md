@@ -24,20 +24,34 @@ The solution enables Farmers to access useful infornation using simple mobile ph
 
 ### Create SQL database an SQL server inside the Resource Group
 
-![SQL DB CONFIGURATION](<img src="./screenshorts/sql-database.png" alt="SQL DB CONFIGURATION" style="width:60%; height:auto;">)
+![SQL DB CONFIGURATION](./screenshorts/sql-database.png)
 
 ### Create Azure App Service and select a pricing plan
 
-![ ](<img src="./screenshorts/app-service.png" alt="Azure App Service" style="width:60%; height:auto;">)
+![Azure App Service ](./screenshorts/app-service.png)
 
 ### Deploy project to Azure App Service using vscode extension
 
+![Azure App Service Deployment on vs code ](./screenshorts/vscode.png)
+
+![Azure App Service ](./screenshorts/vscode-azure-deployment.png)
+
 ### Create a ussd channel and link the callback url to Azure App service url
+
+![Azure App Service ](./screenshorts/AfricasTalking-callback-url.png)
 
 ## Testing Project on Africa's Talking Simulator Sandbox
 
 ### Africa's Talking Simulator Sandbox (inputting the ussd code)
 
-### Africa's Talking Simulator Sandbox
+![Azure App Service ](./screenshorts/AfricasTalking-Sandbox-Simulator.png)
 
-### Africa's Talking Simulator Sandbox
+### Africa's Talking Simulator Sandbox: getting reply from the app
+
+Reply from Azure after dailing the the ussd code
+![Azure App Service ](./screenshorts/AfricasTalking-Sandbox-Simulator-reply-from-server.png)
+
+### Africa's Talking Simulator Sandbox: other interface on the app
+
+![Azure App Service ](./screenshorts/AfricasTalking-Sandbox-Simulator-server-reply.png)
+![Azure App Service ](./screenshorts/AfricasTalking-Sandbox-Simulator-other-interface-reply.png)
