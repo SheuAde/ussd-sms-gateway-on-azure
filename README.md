@@ -20,7 +20,7 @@ The solution enables Farmers to access useful infornation using simple mobile ph
 
 ### Create Azure Resource Group
 
-![image alt](image url)
+![image alt](./screenshorts/Azure-resource-group.png)
 
 ### Create SQL database an SQL server inside the Resource Group
 
